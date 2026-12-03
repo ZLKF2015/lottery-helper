@@ -27319,7 +27319,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "ssq": {
           "issue": "26138",
@@ -27336,8 +27336,46 @@
             10
           ],
           "wins": []
+        },
+        "dlt": {
+          "issue": "26138",
+          "drawDate": "2026-12-02",
+          "red": [
+            5,
+            6,
+            8,
+            17,
+            19
+          ],
+          "blue": [
+            6,
+            8
+          ],
+          "wins": [
+            {
+              "idx": 1,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  8,
+                  18,
+                  19,
+                  27,
+                  31
+                ],
+                "blue": [
+                  4,
+                  6
+                ]
+              }
+            }
+          ]
         }
-      }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-02-mx5zsjdv",
@@ -27479,7 +27517,66 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26138",
+          "drawDate": "2026-12-02",
+          "red": [
+            5,
+            6,
+            8,
+            17,
+            19
+          ],
+          "blue": [
+            6,
+            8
+          ],
+          "wins": [
+            {
+              "idx": 2,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  1,
+                  8,
+                  12,
+                  19,
+                  29
+                ],
+                "blue": [
+                  8,
+                  11
+                ]
+              }
+            },
+            {
+              "idx": 5,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  1,
+                  5,
+                  17,
+                  20,
+                  22
+                ],
+                "blue": [
+                  3,
+                  8
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-03-mx7og94v",
