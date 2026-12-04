@@ -27516,7 +27516,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26138",
@@ -27570,6 +27570,43 @@
                 "blue": [
                   3,
                   8
+                ]
+              }
+            }
+          ]
+        },
+        "ssq": {
+          "issue": "26139",
+          "drawDate": "2026-12-03",
+          "red": [
+            2,
+            8,
+            15,
+            16,
+            23,
+            32
+          ],
+          "blue": [
+            3
+          ],
+          "wins": [
+            {
+              "idx": 3,
+              "tier": 6,
+              "name": "六等奖",
+              "redMatch": 1,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  3,
+                  17,
+                  18,
+                  19,
+                  23,
+                  26
+                ],
+                "blue": [
+                  3
                 ]
               }
             }
@@ -27718,7 +27755,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26139",
+          "drawDate": "2026-12-03",
+          "red": [
+            2,
+            8,
+            15,
+            16,
+            23,
+            32
+          ],
+          "blue": [
+            3
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-05-mx9g5dzj",
