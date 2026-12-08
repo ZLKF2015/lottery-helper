@@ -27929,7 +27929,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26139",
@@ -27944,6 +27944,22 @@
           "blue": [
             4,
             5
+          ],
+          "wins": []
+        },
+        "ssq": {
+          "issue": "26140",
+          "drawDate": "2026-12-06",
+          "red": [
+            1,
+            6,
+            7,
+            10,
+            12,
+            18
+          ],
+          "blue": [
+            2
           ],
           "wins": []
         }
@@ -28089,7 +28105,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26140",
+          "drawDate": "2026-12-06",
+          "red": [
+            1,
+            6,
+            7,
+            10,
+            12,
+            18
+          ],
+          "blue": [
+            2
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-07-mxca8s9k",
