@@ -29044,7 +29044,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26142",
@@ -29078,6 +29078,43 @@
                 "blue": [
                   3,
                   9
+                ]
+              }
+            }
+          ]
+        },
+        "ssq": {
+          "issue": "26143",
+          "drawDate": "2026-12-13",
+          "red": [
+            7,
+            15,
+            17,
+            21,
+            27,
+            30
+          ],
+          "blue": [
+            14
+          ],
+          "wins": [
+            {
+              "idx": 1,
+              "tier": 6,
+              "name": "六等奖",
+              "redMatch": 0,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  3,
+                  4,
+                  9,
+                  23,
+                  25,
+                  31
+                ],
+                "blue": [
+                  14
                 ]
               }
             }
@@ -29225,7 +29262,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26142",
@@ -29259,6 +29296,43 @@
                 "blue": [
                   8,
                   9
+                ]
+              }
+            }
+          ]
+        },
+        "ssq": {
+          "issue": "26143",
+          "drawDate": "2026-12-13",
+          "red": [
+            7,
+            15,
+            17,
+            21,
+            27,
+            30
+          ],
+          "blue": [
+            14
+          ],
+          "wins": [
+            {
+              "idx": 1,
+              "tier": 5,
+              "name": "五等奖",
+              "redMatch": 4,
+              "blueMatch": 0,
+              "pick": {
+                "red": [
+                  13,
+                  17,
+                  21,
+                  27,
+                  30,
+                  33
+                ],
+                "blue": [
+                  15
                 ]
               }
             }
@@ -29407,7 +29481,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26143",
+          "drawDate": "2026-12-13",
+          "red": [
+            7,
+            15,
+            17,
+            21,
+            27,
+            30
+          ],
+          "blue": [
+            14
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-14-mxmq46nl",
