@@ -29872,7 +29872,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "ssq": {
           "issue": "26144",
@@ -29906,6 +29906,43 @@
                 ],
                 "blue": [
                   8
+                ]
+              }
+            }
+          ]
+        },
+        "dlt": {
+          "issue": "26144",
+          "drawDate": "2026-12-16",
+          "red": [
+            11,
+            23,
+            24,
+            26,
+            31
+          ],
+          "blue": [
+            6,
+            12
+          ],
+          "wins": [
+            {
+              "idx": 5,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  3,
+                  11,
+                  23,
+                  29,
+                  34
+                ],
+                "blue": [
+                  6,
+                  11
                 ]
               }
             }
@@ -30054,7 +30091,46 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26144",
+          "drawDate": "2026-12-16",
+          "red": [
+            11,
+            23,
+            24,
+            26,
+            31
+          ],
+          "blue": [
+            6,
+            12
+          ],
+          "wins": [
+            {
+              "idx": 3,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  19,
+                  23,
+                  26,
+                  34,
+                  35
+                ],
+                "blue": [
+                  6,
+                  10
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-17-mxqm3f0r",
