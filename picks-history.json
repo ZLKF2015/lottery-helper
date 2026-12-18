@@ -30090,7 +30090,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26144",
@@ -30128,6 +30128,22 @@
               }
             }
           ]
+        },
+        "ssq": {
+          "issue": "26145",
+          "drawDate": "2026-12-17",
+          "red": [
+            4,
+            9,
+            10,
+            14,
+            22,
+            32
+          ],
+          "blue": [
+            10
+          ],
+          "wins": []
         }
       },
       "notified": true
@@ -30272,7 +30288,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26145",
+          "drawDate": "2026-12-17",
+          "red": [
+            4,
+            9,
+            10,
+            14,
+            22,
+            32
+          ],
+          "blue": [
+            10
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-18-mxruvjrs",
