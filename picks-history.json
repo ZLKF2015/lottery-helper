@@ -30287,7 +30287,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "ssq": {
           "issue": "26145",
@@ -30304,8 +30304,46 @@
             10
           ],
           "wins": []
+        },
+        "dlt": {
+          "issue": "26145",
+          "drawDate": "2026-12-19",
+          "red": [
+            13,
+            16,
+            17,
+            25,
+            29
+          ],
+          "blue": [
+            1,
+            10
+          ],
+          "wins": [
+            {
+              "idx": 1,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  7,
+                  11,
+                  13,
+                  16,
+                  18
+                ],
+                "blue": [
+                  8,
+                  10
+                ]
+              }
+            }
+          ]
         }
-      }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-18-mxruvjrs",
@@ -30447,7 +30485,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26145",
+          "drawDate": "2026-12-19",
+          "red": [
+            13,
+            16,
+            17,
+            25,
+            29
+          ],
+          "blue": [
+            1,
+            10
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-19-mxt9taio",
@@ -30589,7 +30644,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26145",
+          "drawDate": "2026-12-19",
+          "red": [
+            13,
+            16,
+            17,
+            25,
+            29
+          ],
+          "blue": [
+            1,
+            10
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-20-mxunnvq8",
