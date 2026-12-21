@@ -30484,7 +30484,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26145",
@@ -30499,6 +30499,22 @@
           "blue": [
             1,
             10
+          ],
+          "wins": []
+        },
+        "ssq": {
+          "issue": "26146",
+          "drawDate": "2026-12-20",
+          "red": [
+            2,
+            11,
+            13,
+            15,
+            25,
+            31
+          ],
+          "blue": [
+            14
           ],
           "wins": []
         }
@@ -30643,7 +30659,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26145",
@@ -30658,6 +30674,22 @@
           "blue": [
             1,
             10
+          ],
+          "wins": []
+        },
+        "ssq": {
+          "issue": "26146",
+          "drawDate": "2026-12-20",
+          "red": [
+            2,
+            11,
+            13,
+            15,
+            25,
+            31
+          ],
+          "blue": [
+            14
           ],
           "wins": []
         }
@@ -30803,7 +30835,66 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26146",
+          "drawDate": "2026-12-20",
+          "red": [
+            2,
+            11,
+            13,
+            15,
+            25,
+            31
+          ],
+          "blue": [
+            14
+          ],
+          "wins": [
+            {
+              "idx": 1,
+              "tier": 6,
+              "name": "六等奖",
+              "redMatch": 1,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  2,
+                  10,
+                  12,
+                  19,
+                  23,
+                  24
+                ],
+                "blue": [
+                  14
+                ]
+              }
+            },
+            {
+              "idx": 5,
+              "tier": 6,
+              "name": "六等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  4,
+                  11,
+                  12,
+                  15,
+                  18,
+                  26
+                ],
+                "blue": [
+                  14
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-21-mxw3mozp",
