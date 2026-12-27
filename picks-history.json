@@ -31640,7 +31640,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "ssq": {
           "issue": "26148",
@@ -31655,6 +31655,22 @@
           ],
           "blue": [
             13
+          ],
+          "wins": []
+        },
+        "dlt": {
+          "issue": "26148",
+          "drawDate": "2026-12-26",
+          "red": [
+            4,
+            10,
+            23,
+            28,
+            33
+          ],
+          "blue": [
+            4,
+            9
           ],
           "wins": []
         }
@@ -31800,7 +31816,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26148",
+          "drawDate": "2026-12-26",
+          "red": [
+            4,
+            10,
+            23,
+            28,
+            33
+          ],
+          "blue": [
+            4,
+            9
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-26-my3c1kmi",
@@ -31942,7 +31975,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26148",
+          "drawDate": "2026-12-26",
+          "red": [
+            4,
+            10,
+            23,
+            28,
+            33
+          ],
+          "blue": [
+            4,
+            9
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-27-my4p9yqr",
