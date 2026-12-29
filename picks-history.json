@@ -31815,7 +31815,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26148",
@@ -31830,6 +31830,22 @@
           "blue": [
             4,
             9
+          ],
+          "wins": []
+        },
+        "ssq": {
+          "issue": "26149",
+          "drawDate": "2026-12-27",
+          "red": [
+            2,
+            6,
+            17,
+            19,
+            24,
+            27
+          ],
+          "blue": [
+            12
           ],
           "wins": []
         }
@@ -31974,7 +31990,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26148",
@@ -31989,6 +32005,22 @@
           "blue": [
             4,
             9
+          ],
+          "wins": []
+        },
+        "ssq": {
+          "issue": "26149",
+          "drawDate": "2026-12-27",
+          "red": [
+            2,
+            6,
+            17,
+            19,
+            24,
+            27
+          ],
+          "blue": [
+            12
           ],
           "wins": []
         }
@@ -32133,8 +32165,63 @@
         }
       ],
       "sent": true,
-      "checked": false,
-      "result": null
+      "checked": true,
+      "result": {
+        "ssq": {
+          "issue": "26149",
+          "drawDate": "2026-12-27",
+          "red": [
+            2,
+            6,
+            17,
+            19,
+            24,
+            27
+          ],
+          "blue": [
+            12
+          ],
+          "wins": []
+        },
+        "dlt": {
+          "issue": "26149",
+          "drawDate": "2026-12-28",
+          "red": [
+            1,
+            15,
+            18,
+            23,
+            33
+          ],
+          "blue": [
+            6,
+            7
+          ],
+          "wins": [
+            {
+              "idx": 3,
+              "tier": 9,
+              "name": "九等奖",
+              "redMatch": 2,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  4,
+                  11,
+                  18,
+                  21,
+                  33
+                ],
+                "blue": [
+                  4,
+                  7
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-28-my65hi68",
@@ -32276,7 +32363,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26149",
+          "drawDate": "2026-12-28",
+          "red": [
+            1,
+            15,
+            18,
+            23,
+            33
+          ],
+          "blue": [
+            6,
+            7
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-29-my7u6m4m",
