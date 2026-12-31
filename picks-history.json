@@ -32559,7 +32559,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "ssq": {
           "issue": "26150",
@@ -32574,6 +32574,22 @@
           ],
           "blue": [
             3
+          ],
+          "wins": []
+        },
+        "dlt": {
+          "issue": "26150",
+          "drawDate": "2026-12-30",
+          "red": [
+            2,
+            5,
+            23,
+            32,
+            35
+          ],
+          "blue": [
+            8,
+            9
           ],
           "wins": []
         }
@@ -32719,7 +32735,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "dlt": {
+          "issue": "26150",
+          "drawDate": "2026-12-30",
+          "red": [
+            2,
+            5,
+            23,
+            32,
+            35
+          ],
+          "blue": [
+            8,
+            9
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2026-12-31-myairxs3",
