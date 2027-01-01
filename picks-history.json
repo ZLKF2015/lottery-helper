@@ -32734,7 +32734,7 @@
         }
       ],
       "sent": true,
-      "checked": false,
+      "checked": true,
       "result": {
         "dlt": {
           "issue": "26150",
@@ -32751,8 +32751,46 @@
             9
           ],
           "wins": []
+        },
+        "ssq": {
+          "issue": "26151",
+          "drawDate": "2026-12-31",
+          "red": [
+            5,
+            15,
+            16,
+            17,
+            22,
+            31
+          ],
+          "blue": [
+            8
+          ],
+          "wins": [
+            {
+              "idx": 3,
+              "tier": 6,
+              "name": "六等奖",
+              "redMatch": 1,
+              "blueMatch": 1,
+              "pick": {
+                "red": [
+                  11,
+                  12,
+                  20,
+                  23,
+                  29,
+                  31
+                ],
+                "blue": [
+                  8
+                ]
+              }
+            }
+          ]
         }
-      }
+      },
+      "notified": true
     },
     {
       "id": "2026-12-31-myairxs3",
@@ -32894,7 +32932,24 @@
       ],
       "sent": true,
       "checked": false,
-      "result": null
+      "result": {
+        "ssq": {
+          "issue": "26151",
+          "drawDate": "2026-12-31",
+          "red": [
+            5,
+            15,
+            16,
+            17,
+            22,
+            31
+          ],
+          "blue": [
+            8
+          ],
+          "wins": []
+        }
+      }
     },
     {
       "id": "2027-01-01-mybz2603",
